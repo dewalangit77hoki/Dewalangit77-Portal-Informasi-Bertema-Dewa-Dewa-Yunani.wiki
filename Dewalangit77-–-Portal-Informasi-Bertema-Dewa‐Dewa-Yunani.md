@@ -3,7 +3,7 @@ Mitologi Yunani adalah salah satu warisan budaya terbesar dalam peradaban manusi
 Di sinilah [Dewalangit77](https://www.thebbnlive.com/) hadir. Sebagai portal informasi yang berdedikasi pada tema dewa-dewa Yunani, Dewalangit77 bertujuan untuk menjadi jembatan antara kebijaksanaan masa lalu dan pembaca modern. Platform ini tidak hanya menyajikan dongeng, tetapi juga eksplorasi mendalam mengenai simbolisme dan relevansi para dewa dalam kehidupan masa kini.
 
 Mengapa Memilih Dewalangit77 Sebagai Sumber Referensi?
-Di era digital, informasi tersedia di mana-mana. Namun, [Dewalangit77 Daftar](url)menawarkan sesuatu yang berbeda: kurasi yang rapi dan perspektif yang segar. Nama "Dewalangit" sendiri diambil dari konsep penguasa angkasa (seperti Uranus dan Zeus), yang menyimbolkan wawasan luas tanpa batas.
+Di era digital, informasi tersedia di mana-mana. Namun, [Dewalangit77 Daftar](https://github.com/dewalangit77hoki/Dewalangit77-Portal-Informasi-Bertema-Dewa-Dewa-Yunani/wiki/Dewalangit77-%E2%80%93-Portal-Informasi-Bertema-Dewa%E2%80%90Dewa-Yunani) menawarkan sesuatu yang berbeda: kurasi yang rapi dan perspektif yang segar. Nama "Dewalangit" sendiri diambil dari konsep penguasa angkasa (seperti Uranus dan Zeus), yang menyimbolkan wawasan luas tanpa batas.
 
 Dalam portal ini, pembaca diajak menyelami hierarki rumit para dewa, mulai dari kaum Titan yang digulingkan hingga kejayaan 12 Dewa Olympus. Dewalangit77 menyusun informasi ini agar mudah dicerna, baik oleh pelajar sejarah, penulis novel yang mencari inspirasi, maupun penggemar budaya pop.
 
