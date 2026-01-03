@@ -20,7 +20,7 @@ Saudara Zeus yang menguasai lautan, gempa bumi, dan kuda. Karakter Poseidon seri
 Sering disamakan dengan konsep "setan" dalam budaya modern, padahal Hades dalam mitologi asli adalah sosok yang adil dan pasif. Ia bukan dewa kematian (itu Thanatos), melainkan penguasa tempat orang mati bernaung. Dewalangit77 meluruskan miskonsepsi ini dan menggali sisi lain Hades sebagai dewa kekayaan (Pluto), karena segala mineral berharga berasal dari bawah tanah.
 
 Kekuatan Para Dewi: Kebijaksanaan dan Keindahan
-Portal Dewalangit77 juga memberikan porsi besar bagi peran para dewi yang sering kali menjadi penentu jalannya sejarah mitologi.
+Portal [Dewalangit77 Alternatif](https://www.instructables.com/Dewalangit77-Dunia-Mitologi-Yunani-Dan-Warisan-Bud/) juga memberikan porsi besar bagi peran para dewi yang sering kali menjadi penentu jalannya sejarah mitologi.
 
 Athena: Dewi kebijaksanaan dan strategi perang. Ia adalah representasi dari sisi intelektual peperangan, berbeda dengan Ares yang mewakili kebrutalan. Kisah kelahirannya yang unik dari kepala Zeus menjadi salah satu topik favorit pembaca Dewalangit77.
 
